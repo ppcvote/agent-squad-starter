@@ -1,0 +1,10 @@
+{
+  "name": "agent-squad-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Work order, delivery, review and go-live templates for a small squad of AI agents, with a checker that refuses to close unfinished work.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/kit.test.mjs" }
+}

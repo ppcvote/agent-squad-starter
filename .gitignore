@@ -1,0 +1,7 @@
+# Your own jobs stay on your computer
+/jobs/
+/ledger.jsonl
+
+node_modules/
+.env*
+.DS_Store
